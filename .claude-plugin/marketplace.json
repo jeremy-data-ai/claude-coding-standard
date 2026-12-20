@@ -1,0 +1,14 @@
+{
+  "name": "anyway-works",
+  "description": "Tools by Anyway Works for working with Claude.",
+  "owner": {
+    "name": "Anyway Works"
+  },
+  "plugins": [
+    {
+      "name": "coding-standard",
+      "description": "A coding standard for Claude and its agents, with a check after every edit.",
+      "source": "./"
+    }
+  ]
+}

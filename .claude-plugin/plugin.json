@@ -1,0 +1,19 @@
+{
+  "name": "coding-standard",
+  "version": "1.0.0",
+  "description": "A coding standard for Claude and its agents that keeps a product sellable and auditable on any day: twelve rules with the real cases behind them, a map to ISO 27001, ISO 5055, SOC 2, HIPAA, PCI DSS and OWASP, and a check that runs after every edit.",
+  "author": {
+    "name": "Anyway Works"
+  },
+  "license": "MIT",
+  "keywords": [
+    "coding standard",
+    "code quality",
+    "secure coding",
+    "due diligence",
+    "iso 27001",
+    "hooks"
+  ],
+  "homepage": "https://github.com/jeremy-data-ai/claude-coding-standard",
+  "repository": "https://github.com/jeremy-data-ai/claude-coding-standard"
+}
