@@ -4,7 +4,8 @@ permissions:
   contents: read
 jobs:
   check:
-    runs-on: ubuntu-latest
+    # The newest image has no Python 3.9, which the scripts promise to run on.
+    runs-on: ubuntu-24.04
     timeout-minutes: 10
     strategy:
       matrix:
