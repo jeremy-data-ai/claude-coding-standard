@@ -29,6 +29,8 @@ Each case names what was wrong in the software or its management, what it cost, 
 | 23andMe, 2023 to 2025 | Reused passwords worked on accounts with no required second factor, no rate limit and no monitoring; the company first denied, then blamed its customers | 6.9 million people; 46.75 million USD class settlement; bankruptcy in March 2025; the customer data was sold with the assets | 5, 6, 11 |
 | UnitedHealth and Change Healthcare, 2022 to 2024 | An acquired company with older technology kept a remote portal without a second factor | Health data of about a third of Americans; 22 million USD ransom paid; claims processing down for weeks | 5, 9 |
 
+More cases in which the sale itself went wrong (Skype, Frank, HeadSpin, Autonomy, Saama, Figma, Windsurf), sorted by cause, are in `why-sales-fail.md`.
+
 Survey evidence: 52% of software acquirers found a security problem after closing (West Monroe). 53% had a deal put at risk by a security issue and 65% regretted a deal for that reason (Forescout, 2,700 respondents). Security was the second most common reason a software deal was abandoned.
 
 ## 2. Hardcoded values and assumptions

@@ -1,6 +1,6 @@
 # Ready to sell on any day
 
-What must be true of a product, beyond single files, so that a buyer, an investor or an auditor finds nothing that delays the deal or lowers the price. Buyers sort findings in three bins: fix before closing, fix in the first year, accept. Everything here keeps you out of the first bin.
+What must be true of a product, beyond single files, so that a buyer, an investor or an auditor finds nothing that delays the deal or lowers the price. Buyers sort findings in three bins: fix before closing, fix in the first year, accept. Everything here keeps you out of the first bin. Run `scripts/sale_check.py` for the part a machine can see; `why-sales-fail.md` has the cases behind this list.
 
 ## Ownership
 - One legal entity owns all the code. Every person who wrote any of it signed a written assignment. Under Dutch law copyright moves only by deed, and since 2026 the agreement itself must be in writing.
@@ -19,6 +19,7 @@ What must be true of a product, beyond single files, so that a buyer, an investo
 - The pipeline runs tests, a secret scan, static analysis and a dependency scan, and blocks on failure.
 - Releases are automated, staged and reversible. No release depends on one person's laptop.
 - Versions are pinned. A build today equals a build next month.
+- Every outside service is replaceable or has a written plan for the day it stops, AI models included.
 
 ## How it runs
 - Development, test and production are separate, each with its own credentials.
@@ -26,6 +27,8 @@ What must be true of a product, beyond single files, so that a buyer, an investo
 - Logs answer who did what. Alerts reach a person, and that was proven.
 - A second factor on every admin path. One customer cannot reach another's data, and a test proves it.
 - An incident log exists, even if it is short.
+- All data of one customer can be exported in a common format and erased in full, and both were tested. EU law asks this of online software.
+- The load at which it breaks is known, as a multiple of today's.
 
 ## What is written down
 - An architecture page that matches what runs.
@@ -41,4 +44,4 @@ What must be true of a product, beyond single files, so that a buyer, an investo
 - Accounts, domains or contracts in a private person's name.
 
 ## Measure, do not estimate
-A claim in a data room is worth what can be reproduced. For "what is used": run the real workflows against a copy with line measurement on, delete what never loaded, run again. For "it is secure": a scan report and a penetration test with dates. For "it is tested": the pipeline's own results.
+A claim in a data room is worth what can be reproduced. For "what is used": run the real workflows against a copy with line measurement on, delete what never loaded, run again. For "it is secure": a scan report and a penetration test with dates. For "it is tested": the pipeline's own results. For customers and revenue: the query, its date and a sample the buyer can check.

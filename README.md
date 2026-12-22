@@ -15,9 +15,12 @@ It exists because of what the research behind it found: companies lose deals, mo
 | `skills/coding-standard/references/examples.md` | Before and after, per rule |
 | `skills/coding-standard/references/review.md` | How to review a change, with a fixed report format |
 | `skills/coding-standard/references/sale-readiness.md` | What must exist in a repository before a buyer looks |
+| `skills/coding-standard/references/why-sales-fail.md` | Why software sales broke at large companies, what a finding costs, and what to have ready |
+| `skills/coding-standard/scripts/sale_check.py` | Looks at a whole repository the way a buyer does: what stops a deal, what costs price, what costs trust |
 | `skills/coding-standard/scripts/check_code.py` | A scanner without dependencies; needs Python 3.9 or newer |
 | `hooks/hooks.json` | Runs the scanner on the changed lines after every edit |
 | `commands/review.md` | `/coding-standard:review` to review current changes or a path |
+| `commands/sale.md` | `/coding-standard:sale` to see what a buyer would find |
 
 ## The twelve rules in short
 
@@ -102,6 +105,17 @@ python check_code.py <files or folders> --json      machine-readable
 It exits 1 on a secret in code, a credential in a URL or a swallowed error. Everything else is listed for a person or an agent to judge. In an existing codebase start with `--changed`: it holds new work to the standard without drowning you in old findings.
 
 What it cannot see, and a review must: a missing access check per user and tenant, a value that should have been derived, dead code, licences. The comment-language check recognises Dutch; other languages are not detected.
+
+## Could you sell it today?
+
+```
+python sale_check.py <repository>          what a buyer's reviewer would find
+python sale_check.py <repository> --json   the same as data
+```
+
+It reads the repository and its full history and sorts what it finds: STOPS a deal, PRICE lowers it, TIDY costs trust. It never prints a secret, changes nothing, and ends with what it cannot see: signed rights, contracts, figures, a tested restore. Those stay yours to prove. Licences are read from `package-lock.json` only.
+
+Skype was sold without its core code. Frank was sold on users who did not exist. Autonomy lost a court case over numbers that, told honestly, would have cost a tenth of the price. `why-sales-fail.md` sorts these cases into seven causes, with the evidence that prevents each.
 
 ## Adapting it
 

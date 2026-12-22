@@ -130,6 +130,7 @@ Use the OWASP Application Security Verification Standard as the detailed checkli
 |---|---|---|
 | Product liability (Directive 2024/2853) | applies to products on the market since 9 December 2026 | Software is a product, also as a service. Liability without fault for damage from a defect, including a missing security update. Keep evidence of tests and decisions |
 | Cyber Resilience Act (Regulation 2024/2847) | reporting since September 2026, the rest from December 2027 | An SBOM, vulnerability handling, secure updates, technical documentation. A pure browser app is not in scope by itself; software that runs at the customer is |
+| Data Act (Regulation 2023/2854) | since September 2025; no switching charges from 12 January 2027 | A customer of online software may switch with two months' notice. Export of all their data in a common format, 30 days to fetch it, full erasure after. See `why-sales-fail.md`, section 4 |
 | AI Act | transparency since August 2026; high risk from December 2027 | A chat must say it is AI. Record which model and prompt produced an output |
 
 ## 9a. What customers and sectors pass on to a supplier
